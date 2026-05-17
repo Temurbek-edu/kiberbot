@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSecurity Pro | Mukammal Kurs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;800&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; background-color: #020617; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(56, 189, 248, 0.1); }
+        .gradient-text { background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card-hover:hover { transform: translateY(-5px); border-color: #38bdf8; box-shadow: 0 0 30px rgba(56, 189, 248, 0.15); }
+    </style>
+</head>
+<body class="text-slate-300 leading-relaxed">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-sky-500 rounded-lg flex items-center justify-center text-white shadow-lg shadow-sky-500/20">
+                    <i class="fas fa-terminal text-xl"></i>
+                </div>
+                <span class="text-xl font-extrabold text-white tracking-tighter">CYBER<span class="text-sky-500">PRO</span></span>
+            </div>
+            <div class="hidden lg:flex gap-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#vulnerabilities" class="hover:text-sky-400 transition">Zaifliklar</a>
+                <a href="#methods" class="hover:text-sky-400 transition">Metodlar</a>
+                <a href="#cryptography" class="hover:text-sky-400 transition">Kriptografiya</a>
+                <a href="#tools" class="hover:text-sky-400 transition">Instrumentlar</a>
+            </div>
+            <button class="bg-sky-600 hover:bg-sky-500 text-white px-5 py-2 rounded-full text-sm font-bold transition shadow-lg shadow-sky-600/30">
+                Bog'lanish
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-40 pb-20 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block px-4 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-bold mb-6 border border-sky-500/20 uppercase tracking-widest">Masterclass 2026</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-8 tracking-tight">
+                Raqamli Dunyoni <span class="gradient-text">Himoya Qilishni</span> O'rganing
+            </h1>
+            <p class="text-xl text-slate-400 mb-12 max-w-2xl mx-auto leading-relaxed">
+                Nolinchi kundan to professional darajagacha kiberxavfsizlik asoslari. Hujum metodologiyalari va zamonaviy himoya devorlari haqida to'liq qo'llanma.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#vulnerabilities" class="bg-white text-slate-900 px-8 py-4 rounded-xl font-bold hover:bg-slate-200 transition">Darsni Boshlash</a>
+                <button class="bg-slate-800 text-white px-8 py-4 rounded-xl font-bold border border-slate-700 hover:bg-slate-700 transition">Ochiq Manbalar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <div class="max-w-7xl mx-auto px-6 mb-24 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="glass p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-white mb-1">95%</div>
+            <div class="text-xs text-slate-500 uppercase tracking-widest">Inson Omili</div>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-white mb-1">$8M</div>
+            <div class="text-xs text-slate-500 uppercase tracking-widest">O'rtacha Zarar</div>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-white mb-1">30S</div>
+            <div class="text-xs text-slate-500 uppercase tracking-widest">Hujum Tezligi</div>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-white mb-1">∞</div>
+            <div class="text-xs text-slate-500 uppercase tracking-widest">Xavf Darajasi</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-6">
+        
+        <!-- OWASP Top 10 Section -->
+        <section id="vulnerabilities" class="mb-32">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl font-bold text-white mb-4 italic uppercase">01. Eng Asosiy Zaifliklar</h2>
+                    <p class="text-slate-400 italic">OWASP (Open Web Application Security Project) standarti bo'yicha eng xavfli hujumlar.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Broken Access Control -->
+                <div class="glass p-8 rounded-3xl card-hover transition duration-300">
+                    <div class="w-12 h-12 bg-red-500/20 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-user-lock text-red-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4 italic uppercase">Broken Access Control</h3>
+                    <p class="text-slate-400 mb-6 text-sm">Foydalanuvchilar o'zlariga tegishli bo'lmagan ma'lumotlarni ko'rishi yoki o'chirishi. Masalan: boshqa birovning profilini boshqarish.</p>
+                    <div class="bg-slate-950 p-4 rounded-lg mono text-xs text-sky-400">
+                        GET /api/user/123 <span class="text-red-500"># Unauthorized Access</span>
+                    </div>
+                </div>
+
+                <!-- Cryptographic Failures -->
+                <div class="glass p-8 rounded-3xl card-hover transition duration-300">
+                    <div class="w-12 h-12 bg-yellow-500/20 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-key text-yellow-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4 italic uppercase">Cryptographic Failures</h3>
+                    <p class="text-slate-400 mb-6 text-sm">Ma'lumotlarni shifrlashdagi xatolar. Parollarni ochiq holda saqlash yoki kuchsiz algoritmlardan (MD5, SHA1) foydalanish.</p>
+                    <div class="bg-slate-950 p-4 rounded-lg mono text-xs text-yellow-400">
+                        password = "123" <span class="text-slate-600">// No Hashing!</span>
+                    </div>
+                </div>
+
+                <!-- Injection -->
+                <div class="glass p-8 rounded-3xl card-hover transition duration-300">
+                    <div class="w-12 h-12 bg-emerald-500/20 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-syringe text-emerald-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4 italic uppercase">Injection (SQL/NoSQL)</h3>
+                    <p class="text-slate-400 mb-6 text-sm">Noto'g'ri filtratsiya natijasida xakerlar tizim buyruqlarini o'zgartirib yuborishi. Ma'lumotlar bazasini to'liq nazorat qilish imkonini beradi.</p>
+                    <div class="bg-slate-950 p-4 rounded-lg mono text-xs text-emerald-400">
+                        ' OR '1'='1' -- 
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Engineering Section -->
+        <section id="methods" class="mb-32 relative overflow-hidden bg-slate-900/40 rounded-[3rem] p-12 border border-slate-800">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-extrabold text-white mb-6 uppercase tracking-tighter">Ijtimoiy Muhandislik (Social Engineering)</h2>
+                    <p class="text-slate-400 mb-8 leading-relaxed italic">
+                        Eng kuchli texnik himoyani ham inson omili yordamida chetlab o'tish mumkin. Xakerlar texnologiyani emas, inson psixologiyasini "buzadi".
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <span class="text-sky-500 font-bold italic">PHISHING:</span>
+                            <span class="text-sm">Soxta emaillar orqali login va parollarni o'g'irlash.</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <span class="text-sky-500 font-bold italic">BAITING:</span>
+                            <span class="text-sm">Zararli dastur yuklangan USB fleshkalarni ataylab qoldirish.</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <span class="text-sky-500 font-bold italic">PRETEXTING:</span>
+                            <span class="text-sm">O'zini bank xodimi yoki tizim administratori qilib ko'rsatish.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-sky-500/10 w-full h-80 rounded-2xl border border-sky-500/20 flex items-center justify-center">
+                         <i class="fas fa-brain text-8xl text-sky-500 animate-pulse"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools & Security Section -->
+        <section id="tools" class="mb-32">
+            <h2 class="text-4xl font-bold text-center text-white mb-16 uppercase tracking-tighter italic">Professional Instrumentlar</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-slate-900 rounded-full flex items-center justify-center mx-auto mb-4 border border-slate-700 group-hover:border-sky-500 transition">
+                        <i class="fas fa-search-nodes text-2xl text-slate-500 group-hover:text-sky-500"></i>
+                    </div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-widest italic">NMAP</h4>
+                    <p class="text-[10px] text-slate-500 mt-2 italic uppercase font-bold">Tarmoq Skaneri</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-slate-900 rounded-full flex items-center justify-center mx-auto mb-4 border border-slate-700 group-hover:border-orange-500 transition">
+                        <i class="fas fa-bug text-2xl text-slate-500 group-hover:text-orange-500"></i>
+                    </div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-widest italic">Burp Suite</h4>
+                    <p class="text-[10px] text-slate-500 mt-2 italic uppercase font-bold">Veb Pentesting</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-slate-900 rounded-full flex items-center justify-center mx-auto mb-4 border border-slate-700 group-hover:border-emerald-500 transition">
+                        <i class="fas fa-wifi text-2xl text-slate-500 group-hover:text-emerald-500"></i>
+                    </div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-widest italic">Wireshark</h4>
+                    <p class="text-[10px] text-slate-500 mt-2 italic uppercase font-bold">Trafik Analizi</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-slate-900 rounded-full flex items-center justify-center mx-auto mb-4 border border-slate-700 group-hover:border-purple-500 transition">
+                        <i class="fas fa-ghost text-2xl text-slate-500 group-hover:text-purple-500"></i>
+                    </div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-widest italic">Metasploit</h4>
+                    <p class="text-[10px] text-slate-500 mt-2 italic uppercase font-bold">Eksploytlar</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-20 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="mb-8 flex justify-center gap-6 text-2xl text-slate-600">
+                <i class="fab fa-github hover:text-white cursor-pointer"></i>
+                <i class="fab fa-twitter hover:text-white cursor-pointer"></i>
+                <i class="fab fa-linkedin hover:text-white cursor-pointer"></i>
+            </div>
+            <p class="text-slate-500 text-sm mb-4 italic">Ushbu platforma faqat ta'lim maqsadida yaratilgan. Noqonuniy harakatlar javobgarlikka sabab bo'ladi.</p>
+            <p class="text-xs text-slate-700 uppercase tracking-[0.3em]">© 2026 CyberPro Education System</p>
+        </div>
+    </footer>
+
+</body>
+</html>
